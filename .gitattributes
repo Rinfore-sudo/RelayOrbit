@@ -1,0 +1,11 @@
+# 统一使用 LF 换行：Git for Windows 默认 core.autocrlf=true，会在检出时把文本文件转成 CRLF，
+# 导致不同机器上的 diff 出现整文件换行符变化。
+* text=auto eol=lf
+
+# 图片等二进制资源：不做换行转换、不做文本 diff
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
